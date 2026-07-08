@@ -1,0 +1,15 @@
+# Среда разработки
+.idea/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Файлы компиляции PyInstaller
+build/
+dist/
+*.exe
+*.spec
+
+# База данных
+*.db
